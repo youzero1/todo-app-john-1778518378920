@@ -1,0 +1,117 @@
+.item {
+  padding: 4px 24px;
+  transition: background var(--transition);
+}
+
+.item:hover {
+  background: var(--color-surface-alt);
+}
+
+.completed {
+  background: var(--color-completed-bg);
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 48px;
+}
+
+.checkbox {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  border: 2px solid var(--color-border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: #fff;
+  transition: background var(--transition), border-color var(--transition), transform var(--transition);
+}
+
+.checkbox:hover {
+  border-color: var(--color-primary);
+  transform: scale(1.1);
+}
+
+.checkboxChecked {
+  background: var(--color-success);
+  border-color: var(--color-success);
+}
+
+.text {
+  flex: 1;
+  font-size: 0.95rem;
+  color: var(--color-text);
+  word-break: break-word;
+  user-select: none;
+}
+
+.textCompleted {
+  text-decoration: line-through;
+  color: var(--color-completed-text);
+}
+
+.actions {
+  display: flex;
+  gap: 4px;
+  opacity: 0;
+  transition: opacity var(--transition);
+}
+
+.item:hover .actions {
+  opacity: 1;
+}
+
+.iconBtn {
+  width: 30px;
+  height: 30px;
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background var(--transition), color var(--transition);
+  color: var(--color-text-muted);
+}
+
+.editBtn:hover {
+  background: var(--color-primary-light);
+  color: var(--color-primary);
+}
+
+.deleteBtn:hover {
+  background: #fee2e2;
+  color: var(--color-danger);
+}
+
+.editRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 48px;
+}
+
+.editInput {
+  flex: 1;
+  height: 36px;
+  padding: 0 10px;
+  font-size: 0.95rem;
+  border: 1.5px solid var(--color-border-focus);
+  border-radius: var(--radius-sm);
+  background: var(--color-surface);
+  color: var(--color-text);
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(99,102,241,0.12);
+}
+
+.saveBtn:hover {
+  background: #dcfce7;
+  color: var(--color-success);
+}
+
+.cancelBtn:hover {
+  background: #fee2e2;
+  color: var(--color-danger);
+}
